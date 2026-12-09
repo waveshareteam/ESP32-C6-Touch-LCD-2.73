@@ -2,14 +2,14 @@
   <h1>ESP32-C6-Touch-LCD-2.73</h1>
   <p><strong>搭载 2.73 英寸 320 × 320 触摸液晶屏的 ESP32-C6 开发板</strong></p>
   <p><a href="README.md">English</a> | <strong>简体中文</strong></p>
-  <p><a href="firmware/">📦 出厂固件</a> &middot; <a href="examples/factory/">🧩 出厂源码</a></p>
+  <p><a href="firmware/README_ZH.md">📦 固件</a> &middot; <a href="examples/esp-idf/">🧩 ESP-IDF</a> &middot; <a href="examples/arduino/examples/">🔧 Arduino</a> &middot; <a href="examples/factory/README_ZH.md">出厂程序</a></p>
 </div>
 
 ---
 
 ## ✨ 概述
 
-本仓库提供 ESP-IDF 和 Arduino 外设示例，以及 ESP32-C6-Touch-LCD-2.73 的出厂演示源码与可直接烧录的合并固件。触摸桌面包含显示、触摸、传感器和 GPIO 测试，以及电子时钟、电子徽章和游戏。
+本仓库提供功能对应的 7 个 ESP-IDF 和 Arduino 外设示例，以及 ESP32-C6-Touch-LCD-2.73 的出厂桌面源码与可直接烧录的合并固件。出厂桌面包含显示、触摸、传感器和 GPIO 测试，以及天气、电子时钟、电子徽章和游戏等 11 个应用。
 
 | 功能 | 器件或接口 |
 | --- | --- |
@@ -19,7 +19,8 @@
 | 触摸 | GT911，I²C |
 | 传感器 | QMI8658 惯性传感器、SHTC3 温湿度传感器 |
 | 时钟 | PCF85063A RTC |
-| 无线 | 出厂应用使用 2.4 GHz Wi-Fi |
+| IO 扩展 | CH32V006，I²C 地址 0x24 |
+| 无线 | 2.4 GHz Wi-Fi |
 
 ## 📦 快速开始
 
@@ -68,6 +69,8 @@
 
 ## 📚 资料
 
+- [ESP-IDF 入门](docs/getting-started-idf_ZH.md)
+- [Arduino 入门](docs/getting-started-arduino_ZH.md)
 - [出厂应用使用说明](examples/factory/README_ZH.md)
 - [出厂固件与烧录方法](firmware/README_ZH.md)
 - [板级支持与引脚定义](examples/factory/components/esp32_c6_touch_lcd_2_73/include/bsp/esp32_c6_touch_lcd_2_73.h)
@@ -76,7 +79,8 @@
 
 ## 🤝 支持
 
-产品使用、硬件或订单问题，请联系[微雪技术支持](https://service.waveshare.com/)。
+- 示例或仓库问题：请[提交 Issue](https://github.com/waveshareteam/ESP32-C6-Touch-LCD-2.73/issues)。
+- 产品使用、硬件和订单问题：请联系 [Waveshare 技术支持](https://service.waveshare.com/)。
 
 ## 📄 许可证
 

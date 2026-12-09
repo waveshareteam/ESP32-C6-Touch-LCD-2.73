@@ -2,14 +2,14 @@
   <h1>ESP32-C6-Touch-LCD-2.73</h1>
   <p><strong>ESP32-C6 development board with a 2.73-inch 320 × 320 touch LCD</strong></p>
   <p><strong>English</strong> | <a href="README_ZH.md">简体中文</a></p>
-  <p><a href="firmware/">📦 Factory Firmware</a> &middot; <a href="examples/factory/">🧩 Factory Source</a></p>
+  <p><a href="firmware/">📦 Firmware</a> &middot; <a href="examples/esp-idf/">🧩 ESP-IDF</a> &middot; <a href="examples/arduino/examples/">🔧 Arduino</a> &middot; <a href="examples/factory/README.md">Factory Application</a></p>
 </div>
 
 ---
 
 ## ✨ Overview
 
-This repository provides ESP-IDF and Arduino examples, the factory demonstration source and ready-to-flash firmware for ESP32-C6-Touch-LCD-2.73. The touch desktop includes display, touch, sensor and GPIO tests, a clock, a photo badge and games.
+This repository provides seven matching ESP-IDF and Arduino peripheral examples, the factory desktop source and ready-to-flash firmware for ESP32-C6-Touch-LCD-2.73. The factory desktop includes 11 apps for display, touch, sensor and GPIO tests, weather, a clock, a photo badge and games.
 
 | Feature | Device / interface |
 | --- | --- |
@@ -19,7 +19,8 @@ This repository provides ESP-IDF and Arduino examples, the factory demonstration
 | Touch | GT911, I²C |
 | Sensors | QMI8658 IMU, SHTC3 temperature/humidity |
 | Clock | PCF85063A RTC |
-| Wireless | 2.4 GHz Wi-Fi used by the factory application |
+| IO expander | CH32V006, I²C address 0x24 |
+| Wireless | 2.4 GHz Wi-Fi |
 
 ## 📦 Quick Start
 
@@ -68,6 +69,8 @@ Start with the [ESP-IDF guide](docs/getting-started-idf.md) or [Arduino guide](d
 
 ## 📚 Resources
 
+- [ESP-IDF first use](docs/getting-started-idf.md)
+- [Arduino first use](docs/getting-started-arduino.md)
 - [Factory application guide](examples/factory/README.md)
 - [Factory firmware and flashing](firmware/README.md)
 - [Board support and pin definitions](examples/factory/components/esp32_c6_touch_lcd_2_73/include/bsp/esp32_c6_touch_lcd_2_73.h)
@@ -76,7 +79,8 @@ Start with the [ESP-IDF guide](docs/getting-started-idf.md) or [Arduino guide](d
 
 ## 🤝 Support
 
-For product usage, hardware or order questions, contact [Waveshare support](https://service.waveshare.com/).
+- Example or repository problems: [open an issue](https://github.com/waveshareteam/ESP32-C6-Touch-LCD-2.73/issues).
+- Product usage, hardware or order questions: [Waveshare support](https://service.waveshare.com/).
 
 ## 📄 License
 

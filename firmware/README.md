@@ -1,20 +1,25 @@
-# Factory Firmware
+# ESP32-C6-Touch-LCD-2.73 Factory Firmware
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-Each BIN is a merged image for **ESP32-C6-Touch-LCD-2.73**, flashed at **0x0**. The date in its filename identifies the version; the newest version is listed first.
+For ESP32-C6-Touch-LCD-2.73 (ESP32-C6, 16 MB Flash). The BIN is a complete merged factory image to flash at `0x0`. The date in the filename identifies the version. Use it to restore the factory touch desktop after running Arduino or ESP-IDF examples.
 
-| File | Purpose |
-| --- | --- |
-| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin) | Eleven-app factory desktop, including Badge, Watch and PinsTest. SD-card Photos gallery removed. |
+| File | Purpose | Flash address |
+| --- | --- | --- |
+| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin) | Restore the factory touch desktop. | `0x0` |
 
-Download the BIN, install esptool, connect the board, and replace `PORT` below with its serial port:
+## Flash from Windows
+
+1. Connect the board using a USB data cable. Open [Espressif Flash Download Tool](https://www.espressif.com/en/support/download/other-tools) and select **ESP32-C6**.
+2. Select the downloaded BIN, enable its row, and enter `0x0` as the address. Select the board's serial port and use **DIO, 80 MHz, 16 MB**.
+3. Click **START**. When the tool shows **FINISH**, press **RESET** on the board.
+
+If the tool remains at **Connecting**, hold **BOOT**, press and release **RESET**, and then release **BOOT**. Select the board's serial port again if it changes.
+
+## Flash with esptool
+
+Install esptool with `python -m pip install esptool`. Open a terminal in the folder containing the BIN and replace `COMx` with the board's serial port.
 
 ```sh
-python -m pip install esptool
-python -m esptool --chip esp32c6 --port PORT write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin
+python -m esptool --chip esp32c6 --port COMx write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 "ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin"
 ```
-
-In Flash Download Tool, select ESP32-C6, add this single BIN at `0x0`, and use DIO, 80 MHz and 16 MB. Reset the board after flashing.
-
-Factory source and app controls: [examples/factory](../examples/factory/README.md).
