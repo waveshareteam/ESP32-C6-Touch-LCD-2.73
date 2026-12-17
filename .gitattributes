@@ -1,0 +1,9 @@
+* text=auto
+*.bin binary
+*.pdf binary
+*.jpg binary
+*.png binary
+*.dxf binary
+*.stp binary
+*.step binary
+*.webp binary
