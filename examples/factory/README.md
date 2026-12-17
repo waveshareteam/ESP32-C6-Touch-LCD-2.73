@@ -10,7 +10,7 @@ Use a USB data cable. Insert a FAT32 microSD card to view SD information. Onboar
 
 ## Build and Upload
 
-Follow the [ESP-IDF setup guide](../../docs/getting-started-idf.md), then open this `factory` directory in an ESP-IDF v5.5.4 terminal:
+Follow the [ESP-IDF setup guide](../esp-idf/README.md), then open this `factory` directory in an ESP-IDF v5.5.4 terminal:
 
 ```sh
 idf.py build
@@ -52,7 +52,7 @@ In Button Test, each debounced press should update the corresponding state and c
 ## Connect Wi-Fi
 
 1. The demonstration defaults are SSID **weather-wifi**, password **12345678**. Saved user credentials take priority.
-2. To use another network, open **Settings → Wi-Fi setup**. Scan the displayed QR code or join **C6-Touch-LCD-2.73-XXXXXX**, using the six-character suffix shown on the screen.
+2. To use another network, open **Settings → Wi-Fi setup**. Scan the displayed QR code or join the device hotspot named on the screen.
 3. Join the device's setup hotspot with password **12345678**, then open **http://192.168.4.1** in a browser. Keep the phone on this hotspot even if it reports no Internet.
 4. Enter your router SSID and password. Saved credentials are reused after restart. The C6 supports 2.4 GHz Wi-Fi only.
 
@@ -73,4 +73,4 @@ For badge pictures, open **Badge → Add images / Manage images** (or **Settings
 | Sensor value is unavailable | Check the corresponding I²C initialization/read log; other applications remain usable. |
 | No serial messages | Select the USB Serial/JTAG port, use 115200 baud and press RESET with the monitor open. |
 
-For board connections and display pixel format, see the [board IO guide](../../docs/board-io.md).
+See the [BSP configuration](components/esp32_c6_touch_lcd_2_73/include/bsp/esp32_c6_touch_lcd_2_73.h) for pin assignments. The display renders RGB565 and the ILI9488 driver converts it to RGB666 for transfer.

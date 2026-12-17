@@ -10,7 +10,7 @@
 
 ## 编译与烧录
 
-先按 [ESP-IDF 入门指南](../../docs/getting-started-idf_ZH.md)配置环境，在 ESP-IDF v5.5.4 终端中打开本 `factory` 目录：
+先按 [ESP-IDF 入门指南](../esp-idf/README_ZH.md)配置环境，在 ESP-IDF v5.5.4 终端中打开本 `factory` 目录：
 
 ```sh
 idf.py build
@@ -52,7 +52,7 @@ idf.py -p PORT flash monitor
 ## Wi-Fi 配网
 
 1. 默认演示网络为 **weather-wifi**，密码 **12345678**；已保存的用户网络优先。
-2. 使用其他路由器时，打开 **Settings → Wi-Fi setup**。扫描屏幕上的二维码，或连接 **C6-Touch-LCD-2.73-XXXXXX** 热点，后六位以屏幕为准。
+2. 使用其他路由器时，打开 **Settings → Wi-Fi setup**。扫描屏幕上的二维码，或连接屏幕显示的设备热点。
 3. 手机连接设备热点，密码为 **12345678**，在浏览器打开 **http://192.168.4.1**。即使手机提示无法上网，也请保持连接该热点。
 4. 填写路由器名称和密码并提交。保存后重启会复用该配置，C6 仅支持 2.4 GHz Wi-Fi。
 
@@ -73,4 +73,4 @@ idf.py -p PORT flash monitor
 | 某个传感器无数据 | 检查对应 I²C 初始化和读取日志，其他应用可继续使用。 |
 | 串口无信息 | 选择 USB Serial/JTAG 端口，设为 115200，监视器打开后按 RESET。 |
 
-引脚连接和显示像素格式请参阅[板级 IO 指南](../../docs/board-io_ZH.md)。
+板载引脚定义请参阅 [BSP 配置](components/esp32_c6_touch_lcd_2_73/include/bsp/esp32_c6_touch_lcd_2_73.h)。显示使用 RGB565 绘图，由 ILI9488 驱动转换为 RGB666 传输。
