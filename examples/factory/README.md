@@ -52,7 +52,7 @@ In Button Test, each debounced press should update the corresponding state and c
 ## Connect Wi-Fi
 
 1. The demonstration defaults are SSID **weather-wifi**, password **12345678**. Saved user credentials take priority.
-2. To use another network, open **Settings → Wi-Fi setup**. Scan the displayed QR code or join the device hotspot named on the screen.
+2. To use another network, open **Settings → Wi-Fi setup**. Scan the displayed QR code or join the **C6-Touch-LCD-2.73-xxxx** hotspot named on the screen.
 3. Join the device's setup hotspot with password **12345678**, then open **http://192.168.4.1** in a browser. Keep the phone on this hotspot even if it reports no Internet.
 4. Enter your router SSID and password. Saved credentials are reused after restart. The C6 supports 2.4 GHz Wi-Fi only.
 
