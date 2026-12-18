@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/waveshareteam/esp32-repo-template/v1/schema/product.schema.json",
+  "product": "ESP32-C6-Touch-LCD-2.73",
+  "product_url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-2.73.htm",
+  "tier": 0,
+  "target": "esp32c6",
+  "esp_idf": {
+    "versions": [
+      "v5.5.4"
+    ]
+  },
+  "arduino": {
+    "core": "3.3.12",
+    "fqbn": "esp32:esp32:esp32c6:FlashSize=16M,FlashMode=dio,PartitionScheme=app3M_fat9M_16MB,CDCOnBoot=cdc"
+  },
+  "factory_firmware": {
+    "esp_idf": "v5.5.4"
+  },
+  "overrides": {
+    "markdown_audit": {
+      "classification_rules": [
+        {
+          "category": "first_party_customer",
+          "patterns": [
+            "examples/esp-idf/*/components/esp32_c6_touch_lcd_2_73/README*.md",
+            "examples/factory/components/esp32_c6_touch_lcd_2_73/README*.md"
+          ]
+        },
+        {
+          "category": "embedded_upstream",
+          "patterns": [
+            "examples/esp-idf/*/components/atanisoft__esp_lcd_ili9488/**",
+            "examples/esp-idf/*/components/espressif__esp_lvgl_adapter/**",
+            "examples/esp-idf/*/components/shtc3/**",
+            "examples/factory/components/atanisoft__esp_lcd_ili9488/**",
+            "examples/factory/components/espressif__esp_lvgl_adapter/**",
+            "examples/factory/components/shtc3/**",
+            "examples/factory/components/brookesia_core/**"
+          ]
+        }
+      ]
+    }
+  }
+}
