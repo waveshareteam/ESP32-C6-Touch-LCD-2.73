@@ -6,7 +6,7 @@
 
 | 文件 | 用途 | 烧录地址 |
 | --- | --- | --- |
-| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin) | 恢复出厂触摸桌面。 | `0x0` |
+| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin) | 恢复出厂触摸桌面。 | `0x0` |
 
 ## Windows 烧录
 
@@ -21,5 +21,5 @@
 用 `python -m pip install esptool` 安装 esptool。在 BIN 所在目录打开终端，将 `COMx` 换成开发板串口。
 
 ```sh
-python -m esptool --chip esp32c6 --port COMx write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 "ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin"
+python -m esptool --chip esp32c6 --port COMx write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 "ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin"
 ```

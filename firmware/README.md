@@ -6,7 +6,7 @@ For ESP32-C6-Touch-LCD-2.73 (ESP32-C6, 16 MB Flash). The BIN is a complete merge
 
 | File | Purpose | Flash address |
 | --- | --- | --- |
-| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin) | Restore the factory touch desktop. | `0x0` |
+| [ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin](ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin) | Restore the factory touch desktop. | `0x0` |
 
 ## Flash from Windows
 
@@ -21,5 +21,5 @@ If the tool remains at **Connecting**, hold **BOOT**, press and release **RESET*
 Install esptool with `python -m pip install esptool`. Open a terminal in the folder containing the BIN and replace `COMx` with the board's serial port.
 
 ```sh
-python -m esptool --chip esp32c6 --port COMx write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 "ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261116.bin"
+python -m esptool --chip esp32c6 --port COMx write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 "ESP32-C6-Touch-LCD-2.73_FactoryOnly_20261218.bin"
 ```
