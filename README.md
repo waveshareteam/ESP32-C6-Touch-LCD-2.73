@@ -86,6 +86,7 @@ Versions and board options are defined in [.github/product.json](.github/product
 - [Schematic (PDF)](hardware/schematic/ESP32-C6-Touch-LCD-2.73-Schematic.pdf)
 - [Touch version dimensions](hardware/mechanical/ESP32-C6-Touch-LCD-2.73-Dimensions.webp)
 - [Official product page](https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-2.73.htm)
+- [Gitee repository](https://gitee.com/waveshare/esp32-c6-touch-lcd-2.73)
 - [Wiki documentation (Chinese)](https://docs.waveshare.net/ESP32-C6-Touch-LCD-2.73/)
 - [ESP-IDF examples](examples/esp-idf/)
 - [Arduino examples](examples/arduino/)
